@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "34214966722",
+    "project_id": "aayiroom-d5499",
+    "storage_bucket": "aayiroom-d5499.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34214966722:android:056c2cfb3fcfb0e7b0d25b",
+        "android_client_info": {
+          "package_name": "com.example.aayi_room"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIjn9qScxSHvAXEWG9KmYq5T362A0f83s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
